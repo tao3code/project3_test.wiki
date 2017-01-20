@@ -7,7 +7,8 @@ The robot is designed to be put on legs to help people walking. It is pneumatic,
 The robot has 12 air cylinders. Each cylinder can be charged back or forth, its length is measured by a wire encoder. The robot also has an air compressor, an air sensor, a voltage sensor and a gyroscope. Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
 The robot has an USB-A port, which is an USB-2-Serial port. This is the interface of all devices. 
 # Software
-# Build and run
+# Build and Run
 ## Prepare devices
+### test the robot
 ### emulator
   
