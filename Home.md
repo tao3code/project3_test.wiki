@@ -7,7 +7,7 @@ There is a robot, and this is its software. We will introduce the hardware first
 That is the robot we are talking about, this is a prototype. Please forget the 'J' pipe at the buttock, a seat is missing.
 
 # Overview
-The robot is designed to be put on legs to help people walking. It is pneumatic, driven by an air compressor. This kind of propulsion system has advantages for motive force, cost price, and is easy for mechanics design. Leave the control problems to the software.
+The robot is designed to help people walking. It is pneumatic, driven by an air compressor. This kind of propulsion system has advantages for motive force, cost price, and is easy for mechanics design. Leave the control problems to the software.
 ## How to get the robot
 Please wait, not ready for supply yet....
 
