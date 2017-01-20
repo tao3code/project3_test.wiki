@@ -9,4 +9,5 @@ The robot has an USB-A port, which is an USB-2-Serial port. This is the interfac
 # Software
 # Build and run
 ## Prepare devices
+### emulator
   
