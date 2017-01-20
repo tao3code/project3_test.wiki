@@ -12,8 +12,8 @@ The robot is designed to help people walking. It is pneumatic, driven by an air 
 Please wait, not ready for supply yet....
 
 Maybe we should build an emulator first. 
-## about the name
-Name is not important, the important thing is how to make the hole thing working...
+## About the name
+Name is not important, the important thing is how to make it working...
 # Hardware
 The robot has 12 air cylinders. Each cylinder can be charged back or forth, its length is measured by a wire encoder. The robot also has an air compressor, an air sensor, a voltage sensor and a gyroscope. Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
 
