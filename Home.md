@@ -1,6 +1,6 @@
 Welcome to the project3_test wiki!
 # What is this?
-There is a robot, and this is its software. We will introduce the hardware first, after that we can disscus the  software.
+There is a robot, and this is its software. We will introduce the hardware first, before we discuss the  software.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/robot.jpg)
 
