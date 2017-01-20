@@ -8,6 +8,8 @@ That is the robot we are talking about, this is a prototype. Please forget the '
 
 # Overview
 The robot is designed to help people walking. It is pneumatic, driven by an air compressor. This kind of propulsion system has advantages for motive force, cost price, and is easy for mechanics design. Leave the control problems to the software.
+
+This project is not just an Application for computer  
 ## How to get the robot
 Please wait, not ready for supply yet....
 
