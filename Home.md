@@ -20,7 +20,7 @@ The robot has 12 air cylinders. Each cylinder can be charged back or forth, its 
 
 The robot has an USB-A port, which is an USB-2-Serial port. This is the interface of all devices.
 
-It is possible to use a emulator, but where it is?
+It is possible to use an emulator, but where it is?
 # Software
 Because the robot is controlled via USB, any Computer with USB can be used to run control software. It is support to run under Linux now, more OS will be supported in the future. 
 # Build and Run
