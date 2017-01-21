@@ -45,7 +45,10 @@ Operation Commands is defined by [firmware](https://github.com/tao3code/project3
 It is possible to use an emulator, but where it is?
 # Software
 The software need to check the robot all the time, and send right Operation Command, to make robot work.
-## framework
 We are now running on PC, interactively.
+## Infrastructure and Algorithm
+
+
+
 
   
