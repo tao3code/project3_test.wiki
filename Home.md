@@ -16,7 +16,7 @@ Maybe we should build an emulator first.
 ## About the name
 Name is not important, the important thing is how to make it working...
 # Hardware
-## details
+## Details
 The robot is just simply some metal pipes connected by bearings, like bones and joints. There is always an air cylinder between two linked pipes, like muscle. An air compressor is the source of motive force for all cylinders.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/compressor.jpg) 
