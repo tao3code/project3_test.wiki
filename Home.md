@@ -29,19 +29,18 @@ The robot has 12 air cylinders. Each cylinder can be charged back or forth, its 
 
 That is the encoder mounted on a cylinder.
 
-The robot has an interface board, with a 12V-10A DC powered the hole system. This board controls all the cylinders and air compressor, and has an air sensor, a voltage sensor and a gyroscope. An USB-A and a serial is the input/output port of the robot.
+An interface board, with a 12V-10A DC powered the hole system, controls all the cylinders and air compressor. It also has an air sensor, a voltage sensor and a gyroscope. An USB-A and a serial is the input/output port of the robot.
 
-![That's it](https://github.com/tao3code/stuff/blob/master/ifboard.jpg) 
+![That's it](https://github.com/tao3code/stuff/blob/master/ifboard.jpg)
 
-## summary
+That is the interface board, we are testing the air sensor.
+
+## Summary
 Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
-
-
+User can send Operation Command to its USB or serial port, to do these jobs: Charge one of the cylinders, read its length and speed; Turn on/off compressor; Get current pressure; Get current voltage; get current gyroscope.
+## Todo:
 It is possible to use an emulator, but where it is?
 # Software
-Because the robot is controlled via USB, any Computer with USB can be used to run control software. It is support to run under Linux now, more OS will be supported in the future. 
-# Build and Run
-## Prepare devices
-### test the robot
-### emulator
+
+
   
