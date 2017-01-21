@@ -29,7 +29,7 @@ The robot has 12 air cylinders. Each cylinder can be charged back or forth, its 
 
 That is the encoder mounted on a cylinder.
 
-An interface board, with a 12V-10A DC powered the hole system, controls all the cylinders and air compressor. It also has an air sensor, a voltage sensor and a gyroscope. An USB-A and a serial is the input/output port of the robot.
+An interface board, with a 12V-10A DC powered the hole system, controls all the cylinders and air compressor. It also has an air sensor, a voltage sensor and a gyroscope. An USB-A is the input/output port of the robot.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/ifbord.jpg)
 
