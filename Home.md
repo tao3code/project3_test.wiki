@@ -44,7 +44,7 @@ Operation Commands is defined by [firmware](https://github.com/tao3code/project3
 ## Todo:
 It is possible to use an emulator, but where it is?
 # Software
-The software need to check the robot all the time, and send right Operation Command, to make robot work. There we have a basic problem and a 'scientific' problem: 1, hard ware should be operated in right way; 2, robot works in smart way. So our code is divide into infrastructure part and algorithm part. 
+The software need to check the robot all the time, and send right Operation Command, to make robot work. There we have a basic problem and a 'scientific' problem: 1, hardware should be operated in right way; 2, robot needs to work in smart way. So our code is divide into infrastructure part and algorithm part. 
 ## Infrastructure
 ## Algorithm
 
