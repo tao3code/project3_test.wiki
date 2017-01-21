@@ -16,6 +16,7 @@ Maybe we should build an emulator first.
 ## About the name
 Name is not important, the important thing is how to make it working...
 # Hardware
+## details
 The robot is just simply some metal pipes connected by bearings, like bones and joints. There is always an air cylinder between two linked pipes, like muscle. An air compressor is the source of motive force for all cylinders.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/compressor.jpg) 
@@ -23,10 +24,18 @@ The robot is just simply some metal pipes connected by bearings, like bones and 
 That is the air compressor.
  
 The robot has 12 air cylinders. Each cylinder can be charged back or forth, its length and speed are measured by a wire encoder.
-![That's it](https://github.com/tao3code/stuff/blob/master/cylinder.jpg) 
- The robot also has an air compressor, an air sensor, a voltage sensor and a gyroscope. Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
 
-The robot has an USB-A port, which is an USB-2-Serial port. This is the interface of all devices.
+![That's it](https://github.com/tao3code/stuff/blob/master/cylinder.jpg) 
+
+That is the encoder mounted on a cylinder.
+
+The robot has an interface board, with a 12V-10A DC powered the hole system. This board controls all the cylinders and air compressor, and has an air sensor, a voltage sensor and a gyroscope. An USB-A and a serial is the input/output port of the robot.
+
+![That's it](https://github.com/tao3code/stuff/blob/master/ifboard.jpg) 
+
+## summary
+Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
+
 
 It is possible to use an emulator, but where it is?
 # Software
