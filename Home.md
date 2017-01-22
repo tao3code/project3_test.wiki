@@ -44,6 +44,8 @@ Operation Commands is defined by [firmware](https://github.com/tao3code/project3
 ## Todo:
 We can not afford to build more robots, and the prototype still need improvement. It is possible to use an emulator, but where it is?
 # Software
+You can [get source code and build](https://github.com/tao3code/project3_test/wiki/Build-then-Test) the software by your own.
+
 The software need to check the robot all the time, and send right Operation Command, to make robot work. To make such many things together, the software must have its 'framework'. Besides, we have a basic problem and a 'scientific' problem: 1, hardware should be operated in right way; 2, robot needs to work in smart way. So rest of the code is divide into infrastructure part and algorithm part. 
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/framework.jpg)
