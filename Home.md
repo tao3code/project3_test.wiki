@@ -51,10 +51,10 @@ The software need to check the robot all the time, and send right Operation Comm
 That is the topology of software.
 
 ## framework
-In a programmer's view, it is daemon-client style. We use client to send commands, the daemon processes them with its command system and return some information.
-The daemon do real jobs, without UI, working background, client runs under linux shell now. Someday when we need to run under some kind of window system, just update client.
+In a programmer's view, this is daemon-client style. We use client to send commands, the daemon processes them with its command system and return some information.
+The daemon does real jobs, without UI, working background, client runs under linux shell now. Someday when we need to run under some kind of window system, just update client.
 ## Infrastructure
-Calculate prerequisite before device operation and check result.
+Calculate prerequisite before device operation and check result, make sure hardware is OK.
 ## Algorithm
 
 
