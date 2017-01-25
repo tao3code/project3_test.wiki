@@ -4,7 +4,10 @@ The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Seri
 The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all MCUs. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are Operation Commands, if yes, something will happen, and a response message is send back to you immediately; If not, nothing will happen.
 ## Format of Operation Commands
 `>INDEX OPCODE [PAR1] [PAR2] ... [PARn];`
-_**INDEX**_ can be 0~C, that's hexadecimal index of the 13 MCUs.
+
+_**INDEX**_ can be 0~C, that is index of the 13 MCUs in hexadecimal. You can only talk to 1 MCU in one command.
+
+
  
  
 # Test
