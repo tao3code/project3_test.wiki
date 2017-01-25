@@ -9,9 +9,8 @@ _**INDEX**_ can be 0~C, that is index of the 13 MCUs in hexadecimal. You can onl
 
 _**OPCODE**_ tells what you want the device been selected to do. For example, we want to know what opcode is supported by MCU 0, we can use opcode _**'help'**_. Put these to robot:`>0 help;`. It may answers:`Supported: help test meg12 engine pressure gyroscope voltage`
 
+Opcode may have parameters, we will show these in next section.
 
- 
- 
 # Test
 Find a computer, it should has USB-to-Serial driver, and some kind of Terminal application. Then connect robot to your computer with a USB cable. If you are using Windows, _**putty**_ can be used to do this test. IF you are using Linux, _**minicom**_ can be used. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
 ## Test with Linux
