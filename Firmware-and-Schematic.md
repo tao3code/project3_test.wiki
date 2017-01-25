@@ -1,8 +1,11 @@
-# firmware
-The robot has 13 MCUs(Micro-Controller-Unint), when you put something at its Serial port, you are talking with these MCUs. The firmware is the code of the MCUs.
-## Test
-Find a computer, it shoud has USB-to-Serial driver, and some kind of Terminal application. Then connect robot to your computer with a USB cable.
-### Ubuntu 14
-## Get code and build
+# Firmware
+The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Serial port, you are talking with these MCUs. The firmware is the code of the MCUs.
+# Operation Commands
+The robot has a USB-A, with a USB-to-Serial chip, so you can access the uart of each MCU. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are Operation Commands, if yes, something will happen, and a response message is send back to you immediately.
+## Format 
+# Test
+Find a computer, it should has USB-to-Serial driver, and some kind of Terminal application. Then connect robot to your computer with a USB cable. If you are using Windows, _**putty**_ can be used to do test. IF you are using Linux, _**minicom**_ can be used. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
+## Test with Linux
+# Get code and build
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the fruture.
 # Schematic 
