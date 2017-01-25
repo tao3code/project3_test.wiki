@@ -7,8 +7,7 @@ The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all 
 
 _**INDEX**_ can be 0~C, that is index of the 13 MCUs in hexadecimal. You can only talk to 1 MCU in one command.
 
-_**OPCODE**_ tells what you want the device been selected to do. For example, we want to know what opcode is supported by MCU 0, we can use opcode _**'help'**_. Put these to robot:
-`>0 help;`
+_**OPCODE**_ tells what you want the device been selected to do. For example, we want to know what opcode is supported by MCU 0, we can use opcode _**'help'**_. Put these to robot:`>0 help;`. It may answers:`Supported: help test meg12 engine pressure gyroscope voltage`
 
 
  
