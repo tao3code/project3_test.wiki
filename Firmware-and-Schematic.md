@@ -12,7 +12,7 @@ _**OPCODE**_ tells what you want the device been selected to do. For example, we
 Opcode may have parameters, we will show these in next section.
 
 # Test
-Find a computer, Then connect robot to your computer with a USB cable. Your computer should has USB-to-Serial driver, and some kind of Terminal application. If you are using Windows, install CH3410 driver and _**putty**_to do this test. IF you are using Linux, like Ubuntu, just connect cable and run _**minicom**. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
+Find a computer, Then connect robot to your computer with a USB cable. Your computer should has USB-to-Serial driver, and some kind of Terminal application. If you are using Windows, install CH3410 driver and _**putty**_ to do this test. IF you are using Linux, like Ubuntu, just connect cable and run _**minicom**_. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
 ## Test with Ubuntu14
 # Get code and build
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can just preview the code now.
