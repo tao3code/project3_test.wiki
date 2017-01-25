@@ -1,8 +1,9 @@
 # Firmware
 The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Serial port, you are talking with these MCUs. The firmware is the code of the MCUs.
 # Operation Commands
-The robot has a USB-A, with a USB-to-Serial chip, so you can access the uart of each MCU. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are Operation Commands, if yes, something will happen, and a response message is send back to you immediately.
-## Format 
+The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all MCUs. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are Operation Commands, if yes, something will happen, and a response message is send back to you immediately; If not, nothing will happen.
+## Format of Operation Commands
+ 
 # Test
 Find a computer, it should has USB-to-Serial driver, and some kind of Terminal application. Then connect robot to your computer with a USB cable. If you are using Windows, _**putty**_ can be used to do test. IF you are using Linux, _**minicom**_ can be used. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
 ## Test with Linux
