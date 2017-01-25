@@ -19,5 +19,5 @@ You should see `/dev/ttyUSB*` appears
 ### Step 2, setup minicom
  
 # Get code and build
-How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can just preview the code now.
+How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
 # Schematic 
