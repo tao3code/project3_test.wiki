@@ -3,6 +3,7 @@ The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Seri
 # Operation Commands
 The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all MCUs. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are Operation Commands, if yes, something will happen, and a response message is send back to you immediately; If not, nothing will happen.
 ## Format of Operation Commands
+`>INDEX OPCODE [PAR1] [PAR2] ... [PARn];`
  
 # Test
 Find a computer, it should has USB-to-Serial driver, and some kind of Terminal application. Then connect robot to your computer with a USB cable. If you are using Windows, _**putty**_ can be used to do this test. IF you are using Linux, _**minicom**_ can be used. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
