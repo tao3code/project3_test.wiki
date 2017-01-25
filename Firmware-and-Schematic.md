@@ -15,5 +15,5 @@ Opcode may have parameters, we will show these in next section.
 Find a computer, it should has USB-to-Serial driver, and some kind of Terminal application. Then connect robot to your computer with a USB cable. If you are using Windows, _**putty**_ can be used to do this test. IF you are using Linux, _**minicom**_ can be used. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
 ## Test with Linux
 # Get code and build
-How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the fruture.
+How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code first.
 # Schematic 
