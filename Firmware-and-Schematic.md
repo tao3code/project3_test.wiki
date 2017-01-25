@@ -12,7 +12,7 @@ _**OPCODE**_ tells what you want the device been selected to do. For example, we
 Opcode may have parameters, we will show these in next section.
 
 # Test
-Find a computer, Then connect robot to your computer with a USB cable. Your computer should has USB-to-Serial driver, and some kind of Terminal application. If you are using Windows, install CH3410 driver and _**putty**_ to do this test. IF you are using Linux, like Ubuntu, just connect cable and run _**minicom**_. Communication baud rate should be 115200, 8 bit, 1 stop and no parity. 
+Find a computer, Then connect robot to your computer with a USB cable. Your computer should has USB-to-Serial driver, and some kind of Terminal application. If you are using Windows, install CH3410 driver and _**putty**_ to do this test. IF you are using Linux, like Ubuntu, just connect cable and run _**minicom**_. Communication baud rate should be 115200, 8 bit, 1 stop bit and no parity bit. 
 ## Test with Ubuntu 14
 ### Step 1, connect robot
 You should see `/dev/ttyUSB*` appears
