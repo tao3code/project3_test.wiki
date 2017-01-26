@@ -20,8 +20,11 @@ You should see `/dev/ttyUSB*` appears
 ### Step 3, start test
 Now you can send characters to robot with minicom. 
 #### Query Devices
-First we should check if the 13 MCUs is OK, put these to robot.
+First we should check if the 13 MCUs is OK, use opcode _**report**_, no parameter.  Put these to robot.
+
 `>0 report;`
+
+and watch the return message from robot, it tells you the device name, that would be the most important information you want. The return message of MCU0 is defined in `include/import/firmware.h as MESSAGE_0.`. You can test the rest 12 device in the same way:
 `>1 report;`
 ...
 `>9 report;`
