@@ -35,6 +35,7 @@ It tells you the device name 'IF board', abbrevation for Interface Board. That w
 `>A report;`
 `>B report;`
 `>C report;`
+#### (1) Check system voltage
 # Get code and build
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
 # Schematic 
