@@ -23,6 +23,11 @@ Now you can send characters to robot with minicom.
 First we should check if the 13 MCUs is OK, put these to robot.
 `>0 report;`
 `>1 report;`
+...
+`>9 report;`
+`>A report;`
+`>B report;`
+`>C report;`
 # Get code and build
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
 # Schematic 
