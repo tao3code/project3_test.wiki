@@ -58,6 +58,8 @@ And you may get this:
 `VOL: 3F"`
 
 That is defined in `include/import/firmware.h` as MESSAGE_AIR. Pressure value is a number from 0~ff, machs 0~10psi.
+#### (4) Turn on Air Compressor
+
 # Get code and build
 
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
