@@ -24,7 +24,11 @@ First we should check if the 13 MCUs is OK, use opcode _**report**_, no paramete
 
 `>0 report;`
 
-and watch the return message from robot, it tells you the device name, that would be the most important information you want. The return message of MCU0 is defined in `include/import/firmware.h` as MESSAGE_0. You can test the rest 12 device in the same way:
+and watch the return message from robot, it may look like this
+
+`IF board, ID:0 FAIL:0000 SUM:0000`
+
+It tells you the device name 'IF board', abbrevation for Interface Board. That would be the most important information you want, MCU0 controls devices on interface board. The return message of MCU0 is defined in `include/import/firmware.h` as MESSAGE_0. The rest 12 MCUs control cylinders, you can query them in the same way:
 `>1 report;`
 ...
 `>9 report;`
