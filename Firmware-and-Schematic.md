@@ -17,7 +17,12 @@ Find a computer, Then connect robot to your computer with a USB cable. Your comp
 ### Step 1, connect robot
 You should see `/dev/ttyUSB*` appears
 ### Step 2, setup minicom
- 
+### Step 3, start test
+Now you can send characters to robot with minicom. 
+#### Query Devices
+First we should check if the 13 MCUs is OK, put these to robot.
+`>0 report;`
+`>1 report;`
 # Get code and build
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
 # Schematic 
