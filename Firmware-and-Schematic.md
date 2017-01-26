@@ -19,7 +19,7 @@ You should see `/dev/ttyUSB*` appears
 ### Step 2, setup minicom
 ### Step 3, start test
 Now you can send characters to robot with minicom. 
-#### Query Devices
+#### (1) Query Devices
 First we should check if the 13 MCUs is OK, use opcode _**report**_, no parameter.  Put these to robot.
 
 `>0 report;`
