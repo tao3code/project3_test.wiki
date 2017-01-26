@@ -46,7 +46,7 @@ And you may get this:
 
 `VOL: 7E"`
 
-Voltage value is a number from 0~ff, wich is the ADC value for voltage 0~15V.
+That is defined in `include/import/firmware.h` as MESSAGE_VOL. Voltage value is a number from 0~ff, wich is the ADC value for voltage 0~15V.
 # Get code and build
 
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
