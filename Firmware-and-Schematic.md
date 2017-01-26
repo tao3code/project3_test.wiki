@@ -35,7 +35,7 @@ It tells you the device name 'IF board', abbrevation for Interface Board. That w
 `>A report;`
 `>B report;`
 `>C report;`
-#### (1) Check Voltage Supply
+#### (2) Check Voltage Supply
 The robot is designed to work with 12v voltage, and 11~13v voltage supply is suitable. Although robot has its over voltage protection circuit, do nothing when voltage is too high. If voltage is less than 11V, the electromagnets for cylinders are not able to work.
 
 Send this:
@@ -47,6 +47,17 @@ And you may get this:
 `VOL: 7E"`
 
 That is defined in `include/import/firmware.h` as MESSAGE_VOL. Voltage value is a number from 0~ff, wich is the ADC value for voltage 0~15V.
+#### (3) Check Presure
+The compressed air drives robot move, you should check air presure often.
+Send this:
+
+`>0 presure;`
+
+And you may get this:
+
+`VOL: 3F"`
+
+That is defined in `include/import/firmware.h` as MESSAGE_AIR. Pressure value is a number from 0~ff, machs 0~10psi.
 # Get code and build
 
 How to build and install firmware is depend on MCU vendor tools, it is not for free now. We may find a free way in the future. You can preview the code now.
