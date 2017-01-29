@@ -5,7 +5,7 @@ The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Seri
 
 That are MCUs of the robot. There are 13.
 
-MCU_0 controls air compressor(the engine), voltage sensor, pressure sensor, gyroscope. The rest 12 MCUs are cylinder controllers. All of the MCUs are connected to the system bus, we can access them by index.
+MCU_0 controls air compressor(the engine), voltage sensor, pressure sensor and gyroscope. The rest 12 MCUs are cylinder controllers. All of the MCUs are connected to the system bus, we can access them by index.
 
 # Operation Commands
 The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all MCUs. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are _**Operation Commands**_, if yes, something will happen, and a response message is send back to you immediately; If not, nothing will happen.
