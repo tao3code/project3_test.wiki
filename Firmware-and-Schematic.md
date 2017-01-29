@@ -3,6 +3,8 @@ The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Seri
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/mcus.jpg)
 
+That are 13 MCUs of the robot. MCU_0 controls air compressor(the engine), voltage sensor, pressure sensor, gyroscope. The rest 12 MMCUs are cylinder controllers.
+
 # Operation Commands
 The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all MCUs. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are _**Operation Commands**_, if yes, something will happen, and a response message is send back to you immediately; If not, nothing will happen.
 ## Format of Operation Commands
