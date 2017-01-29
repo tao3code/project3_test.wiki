@@ -1,5 +1,8 @@
 # Firmware
 The robot has 13 MCUs(Micro-Controller-Unit), when you put something at its Serial port, you are talking with these MCUs. Firmware is the program of MCU, the software in ROM.
+
+![That's it](https://github.com/tao3code/stuff/blob/master/mcus.jpg)
+
 # Operation Commands
 The robot has a USB-A, with a USB-to-Serial chip, connect the uart ports of all MCUs. You can send characters to the USB-A, using uart protocol. Every MCU will receive your input and check if they are _**Operation Commands**_, if yes, something will happen, and a response message is send back to you immediately; If not, nothing will happen.
 ## Format of Operation Commands
