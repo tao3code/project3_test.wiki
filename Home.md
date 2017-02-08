@@ -40,7 +40,7 @@ Actually, the robot is just a combination of many devices, each device can be ac
 
 User can send _**Operation Command**_ to its USB or serial port, to do these jobs: Charge one of the cylinders, read its length and speed; Turn on/off compressor; Get current pressure; Get current voltage; get current gyroscope.
 
-Operation Commands is defined by [firmware](https://github.com/tao3code/project3_test/wiki/Firmware-and-Schematic)
+_**Operation Commands**_ is defined by [firmware](https://github.com/tao3code/project3_test/wiki/Firmware-and-Schematic)
 ## Todo:
 We can not afford to build more robots, and the prototype still need improvement. It is possible to use an emulator, but where it is?
 # Software
