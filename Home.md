@@ -38,7 +38,7 @@ That is the interface board, we are testing the air sensor.
 ## Summary
 Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
 
-User can send Operation Command to its USB or serial port, to do these jobs: Charge one of the cylinders, read its length and speed; Turn on/off compressor; Get current pressure; Get current voltage; get current gyroscope.
+User can send _**Operation Command**_ to its USB or serial port, to do these jobs: Charge one of the cylinders, read its length and speed; Turn on/off compressor; Get current pressure; Get current voltage; get current gyroscope.
 
 Operation Commands is defined by [firmware](https://github.com/tao3code/project3_test/wiki/Firmware-and-Schematic)
 ## Todo:
