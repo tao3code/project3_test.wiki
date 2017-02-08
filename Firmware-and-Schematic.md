@@ -35,7 +35,7 @@ and watch the return message from robot, it may look like this
 
 `IF board, ID:0 FAIL:0000 SUM:0000`
 
-It tells you the device name 'IF board', abbrevation for Interface Board. That would be the most important information, it means MCU0 controls all devices on interface board. The return message of MCU0 is defined in `include/import/firmware.h` as MESSAGE_0. The rest 12 MCUs control cylinders, you can query them in the same way:
+It tells you the device name 'IF board', abbrevation for Interface Board. That would be the most important information, it means MCU_0 controls all devices on interface board. The return message of MCU_0 is defined in `include/import/firmware.h` as MESSAGE_0. The rest 12 MCUs control cylinders, you can query them in the same way:
 `>1 report;`
 ...
 `>9 report;`
