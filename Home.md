@@ -18,11 +18,14 @@ Name is not important, the important thing is how to make it working...
 # Hardware
 Hardware is the mechanical structure, pneumatic system and electrical circuit of the robot。
 ## Mechanical Structure
-The robot is just simply some metal pipes connected by bearings, like bones and joints. There is always an air cylinder between two linked pipes, like muscle.
+The robot is just simply some metal pipes connected by bearings, like bones and joints. There is always an air cylinder between two linked pipes, like muscle. The cylinder set the metal bones in motion, when its piston rod is pulled by compressed air.
 ## Pneumatic System
-An air compressor is the source of motive force for all cylinders.
+An air compressor is the source of motive force for all cylinders. And each cylinder is controlled by a solenoid valve.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/compressor.jpg) 
+
+The solenoid valve is turned by default, and its output air gate is selected by its electromagnets.
+So that wen can control the cylinder by electrical circuit. 
 
 That is the air compressor.
  
