@@ -25,8 +25,10 @@ An air compressor is the source of motive force for all cylinders. And each cyli
 ![That's it](https://github.com/tao3code/stuff/blob/master/compressor.jpg) 
 
 That is the air compressor.
-The solenoid valve is turned by default, and its output air gate is selected by its electromagnets.
+
+The solenoid valve is off by default, and its output air gate is selected by 2 electromagnets.
 So that wen can control the cylinder by electrical circuit. 
+
 The robot has 12 air cylinders. Each cylinder can be charged back or forth, its length and speed are measured by a cylinder controller. The cylinder controller controls a solenoid valve, too.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/cylinder.jpg) 
