@@ -4,7 +4,7 @@ There is a robot, and this is its software. We will introduce the hardware first
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/robot.jpg)
 
-That is the robot we are talking about, this is a prototype. Please forget the 'J' pipe at the buttock, a seat is missing.
+That is the robot, this is a prototype. Please forget the 'J' pipe at the buttock, a seat is missing.
 
 # Overview
 The robot is designed to help people walking. It is pneumatic, driven by an air compressor. This kind of propulsion system has advantages for motive force, cost price, and is easy for mechanics design. Leave the control problems to the software.
@@ -24,22 +24,23 @@ An air compressor is the source of motive force for all cylinders. And each cyli
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/compressor.jpg) 
 
+That is the air compressor.
 The solenoid valve is turned by default, and its output air gate is selected by its electromagnets.
 So that wen can control the cylinder by electrical circuit. 
-
-That is the air compressor.
- 
 The robot has 12 air cylinders. Each cylinder can be charged back or forth, its length and speed are measured by a wire encoder.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/cylinder.jpg) 
 
 That is the encoder mounted on a cylinder.
 
-An interface board, with a 12V-10A DC powered the hole system, controls all the cylinders and air compressor. It also has an air sensor, a voltage sensor and a gyroscope. An USB-A is the input/output port of the robot.
+## Electrical System
+An interface board, with a 12V-10A DC powes the hole system, controls the air compressor. It also has an air sensor, a voltage sensor and a gyroscope. An USB-A is the input/output port of the robot.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/ifbord.jpg)
 
 That is the interface board, we are testing the air sensor.
+
+Interface board and all of the cylinder controllers are connected to the bus, 
 
 ## Summary
 Actually, the robot is just a combination of many devices, each device can be accessed and controlled individually, It is the software's responsibility to use these devices and perform walk motions.
