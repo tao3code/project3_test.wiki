@@ -31,6 +31,8 @@ So that wen can control the cylinder by electrical circuit.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/Pneumatic.jpg) 
 
+That how does the pneumatic system works: the cylinder rode is pushed by compressed air, its direction is controlled by solenoid valve. The compressor generates compressed air. 
+
 The robot has 12 air cylinders. Each cylinder can be charged back or forth, its length and speed are measured by a cylinder controller. The cylinder controller controls a solenoid valve, too.
 
 ![That's it](https://github.com/tao3code/stuff/blob/master/cylinder.jpg) 
